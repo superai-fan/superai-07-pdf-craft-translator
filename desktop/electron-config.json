@@ -1,0 +1,52 @@
+{
+  "appId": "com.superai.pdfcrafttranslator",
+  "productName": "SuperAI PaperCraft Studio",
+  "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
+  "directories": {
+    "output": "release",
+    "buildResources": "desktop"
+  },
+  "files": [
+    "dist/**/*",
+    "desktop/pywebview_launcher.py",
+    "desktop/electron-config.json",
+    "!**/*.pyc",
+    "!**/__pycache__/**"
+  ],
+  "asar": true,
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "${productName}-${version}-Windows-${arch}.${ext}"
+  },
+  "portable": {
+    "artifactName": "${productName}-${version}-Windows-portable-${arch}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "perMachine": false
+  },
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["x64", "arm64"]
+      }
+    ],
+    "category": "public.app-category.productivity",
+    "artifactName": "${productName}-${version}-macOS-${arch}.${ext}"
+  },
+  "dmg": {
+    "sign": false,
+    "writeUpdateInfo": false
+  }
+}

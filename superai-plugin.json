@@ -1,0 +1,31 @@
+{
+  "id": "superai-07",
+  "slug": "pdf-craft-translator",
+  "name_en": "SuperAI PDF Craft Translator",
+  "name_zh": "SuperAI 论文精译官",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "office",
+    "pdf",
+    "translation",
+    "academic",
+    "writing",
+    "study",
+    "论文翻译",
+    "文档解析",
+    "学术阅读"
+  ],
+  "summary_en": "Layout-preserving PDF and scanned book parser that converts academic papers into structured Markdown and bilingual translations.",
+  "summary_zh": "保留公式与排版的 PDF 与扫描书解析插件，一键转换学术论文为结构化双语译文。",
+  "homepage": "https://superai.fan/plugins/pdf-craft-translator",
+  "zero_trust_verified": true,
+  "repository": "https://github.com/superai-fan/superai-07-pdf-craft-translator"
+}
